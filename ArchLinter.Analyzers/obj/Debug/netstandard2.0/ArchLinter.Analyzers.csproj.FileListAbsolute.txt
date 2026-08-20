@@ -1,0 +1,11 @@
+C:\Github\ArchLinter\ArchLinter.Analyzers\bin\Debug\netstandard2.0\ArchLinter.Analyzers.deps.json
+C:\Github\ArchLinter\ArchLinter.Analyzers\bin\Debug\netstandard2.0\ArchLinter.Analyzers.dll
+C:\Github\ArchLinter\ArchLinter.Analyzers\bin\Debug\netstandard2.0\ArchLinter.Analyzers.pdb
+C:\Github\ArchLinter\ArchLinter.Analyzers\obj\Debug\netstandard2.0\ArchLinter.Analyzers.csproj.AssemblyReference.cache
+C:\Github\ArchLinter\ArchLinter.Analyzers\obj\Debug\netstandard2.0\ArchLinter.Analyzers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Github\ArchLinter\ArchLinter.Analyzers\obj\Debug\netstandard2.0\ArchLinter.Analyzers.AssemblyInfoInputs.cache
+C:\Github\ArchLinter\ArchLinter.Analyzers\obj\Debug\netstandard2.0\ArchLinter.Analyzers.AssemblyInfo.cs
+C:\Github\ArchLinter\ArchLinter.Analyzers\obj\Debug\netstandard2.0\ArchLinter.Analyzers.csproj.CoreCompileInputs.cache
+C:\Github\ArchLinter\ArchLinter.Analyzers\obj\Debug\netstandard2.0\ArchLinter.Analyzers.sourcelink.json
+C:\Github\ArchLinter\ArchLinter.Analyzers\obj\Debug\netstandard2.0\ArchLinter.Analyzers.dll
+C:\Github\ArchLinter\ArchLinter.Analyzers\obj\Debug\netstandard2.0\ArchLinter.Analyzers.pdb

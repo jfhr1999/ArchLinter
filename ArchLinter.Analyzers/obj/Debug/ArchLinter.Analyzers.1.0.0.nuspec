@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>ArchLinter.Analyzers</id>
+    <version>1.0.0</version>
+    <authors>ArchLinter.Analyzers</authors>
+    <description>Package Description</description>
+    <repository type="git" commit="09abf0572ae0498a17a7200c322d6e6f91868580" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Microsoft.CodeAnalysis.CSharp" version="4.8.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Github\ArchLinter\ArchLinter.Analyzers\bin\Debug\netstandard2.0\ArchLinter.Analyzers.dll" target="analyzers\dotnet\cs\ArchLinter.Analyzers.dll" />
+  </files>
+</package>
