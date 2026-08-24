@@ -46,8 +46,7 @@
               "RelativeToolTip": "ArchLinter.Tests\\Verifiers\\CSharpAnalyzerVerifier.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-23T04:55:06.718Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-23T04:55:06.718Z"
             },
             {
               "$type": "Document",
@@ -59,8 +58,7 @@
               "RelativeToolTip": "ArchLinter.Tests\\PrivateFieldNamingAnalyzerTests.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-23T04:53:06.647Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-23T04:53:06.647Z"
             },
             {
               "$type": "Document",
@@ -85,8 +83,7 @@
               "RelativeToolTip": "ArchLinter.Tests\\AsyncSuffixAnalyzerTests.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABrAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-23T04:37:50.609Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-23T04:37:50.609Z"
             },
             {
               "$type": "Document",
@@ -98,8 +95,7 @@
               "RelativeToolTip": "ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-08-23T04:37:50.615Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-23T04:37:50.615Z"
             },
             {
               "$type": "Document",
@@ -111,8 +107,7 @@
               "RelativeToolTip": "ArchLinter.Analyzers\\AsyncSuffixAnalizer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-23T04:37:50.62Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-23T04:37:50.62Z"
             }
           ]
         }

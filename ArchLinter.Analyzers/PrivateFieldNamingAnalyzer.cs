@@ -6,7 +6,7 @@ using System.Collections.Immutable;
 namespace ArchLinter.Analyzers
 {
     [DiagnosticAnalyzer(LanguageNames.CSharp)]
-    public class PrivateFiledNamingAnalyzer : DiagnosticAnalyzer
+    public class PrivateFieldNamingAnalyzer : DiagnosticAnalyzer
     {
         public const string DiagnosticId = "ARCH002";
 

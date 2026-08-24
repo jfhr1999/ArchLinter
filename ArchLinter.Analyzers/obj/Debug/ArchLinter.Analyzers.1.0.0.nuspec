@@ -5,10 +5,12 @@
     <version>1.0.0</version>
     <authors>ArchLinter.Analyzers</authors>
     <description>Package Description</description>
-    <repository type="git" commit="cc8e2ed20998a6ee611d77013e294e53d84996c4" />
+    <repository type="git" commit="89806442d3fc15f8a69e9e39d26fcbf43f6f6773" />
     <dependencies>
       <group targetFramework=".NETStandard2.0">
         <dependency id="Microsoft.CodeAnalysis.CSharp" version="4.8.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.CodeAnalysis.CSharp.Workspaces" version="4.8.0" exclude="Build,Analyzers" />
+        <dependency id="System.Composition" version="8.0.0" exclude="Build,Analyzers" />
       </group>
     </dependencies>
   </metadata>

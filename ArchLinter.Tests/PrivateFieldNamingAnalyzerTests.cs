@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-using VerifyCS = ArchLinter.Tests.Verifiers.CSharpAnalyzerVerifier<ArchLinter.Analyzers.PrivateFiledNamingAnalyzer>;
+using VerifyCS = ArchLinter.Tests.Verifiers.CSharpAnalyzerVerifier<ArchLinter.Analyzers.PrivateFieldNamingAnalyzer>;
 
 namespace ArchLinter.Tests
 {
