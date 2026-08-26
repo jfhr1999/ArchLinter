@@ -1,0 +1,38 @@
+Code snippet
+
+## Build and Compilation Outputs
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+build/
+artifacts/
+
+## User-specific files & IDE configuration
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.idea/
+*.userprefs
+*.launchSettings.json
+
+## NuGet Packages & Restores
+*.nupkg
+*.snupkg
+**/packages/
+project.assets.json
+project.nuget.cache
+*.nuget.props
+*.nuget.targets
+
+## Test & Coverage Results
+[Tt]est[Rr]esult*/
+[Cc]overage/
+*.coverage
+*.coveragexml
+
+## OS Generated Files
+.DS_Store
+Thumbs.db

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ArchLinter.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b1e42a6a39fefe9d3d29115c4037bc564b948dae")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+90b3da5c19f3938a3bdcc3fdc879d10c45bb6e92")]
 [assembly: System.Reflection.AssemblyProductAttribute("ArchLinter.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ArchLinter.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

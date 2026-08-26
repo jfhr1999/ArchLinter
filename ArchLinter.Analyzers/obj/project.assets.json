@@ -2080,7 +2080,7 @@
     "version": "1.0.0",
     "restore": {
       "projectUniqueName": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj",
-      "projectName": "ArchLinter.Analyzers",
+      "projectName": "ArchLinter",
       "projectPath": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj",
       "packagesPath": "C:\\Users\\josef\\.nuget\\packages\\",
       "outputPath": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\obj\\",

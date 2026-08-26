@@ -2830,7 +2830,7 @@
           "build/net6.0/xunit.runner.visualstudio.props": {}
         }
       },
-      "ArchLinter.Analyzers/1.0.0": {
+      "ArchLinter/1.0.0": {
         "type": "project",
         "framework": ".NETStandard,Version=v2.0",
         "dependencies": {
@@ -2839,10 +2839,10 @@
           "System.Composition": "8.0.0"
         },
         "compile": {
-          "bin/placeholder/ArchLinter.Analyzers.dll": {}
+          "bin/placeholder/ArchLinter.dll": {}
         },
         "runtime": {
-          "bin/placeholder/ArchLinter.Analyzers.dll": {}
+          "bin/placeholder/ArchLinter.dll": {}
         }
       }
     }
@@ -8222,7 +8222,7 @@
         "xunit.runner.visualstudio.nuspec"
       ]
     },
-    "ArchLinter.Analyzers/1.0.0": {
+    "ArchLinter/1.0.0": {
       "type": "project",
       "path": "../ArchLinter.Analyzers/ArchLinter.Analyzers.csproj",
       "msbuildProject": "../ArchLinter.Analyzers/ArchLinter.Analyzers.csproj"
@@ -8230,7 +8230,7 @@
   },
   "projectFileDependencyGroups": {
     "net8.0": [
-      "ArchLinter.Analyzers >= 1.0.0",
+      "ArchLinter >= 1.0.0",
       "Microsoft.CodeAnalysis.CSharp.Analyzer.Testing.XUnit >= 1.1.1",
       "Microsoft.CodeAnalysis.CSharp.CodeFix.Testing.XUnit >= 1.1.1",
       "Microsoft.NET.Test.Sdk >= 17.8.0",
