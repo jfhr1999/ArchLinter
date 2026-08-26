@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="ArchLinter.Analyzers/ArchLinter.Analyzers.csproj" />
+  <Project Path="ArchLinter.SampleApi/ArchLinter.SampleApi.csproj" />
   <Project Path="ArchLinter.Tests/ArchLinter.Tests.csproj" />
 </Solution>

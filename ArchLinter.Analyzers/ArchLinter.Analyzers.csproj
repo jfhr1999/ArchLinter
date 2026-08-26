@@ -8,6 +8,13 @@
 	  <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 	  <IncludeBuildOutput>false</IncludeBuildOutput>
 
+	  <EnforceExtendedAnalyzerRules>true</EnforceExtendedAnalyzerRules>
+	  <NoWarn>$(NoWarn);RS2008;CS8604</NoWarn>
+
+	  <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+	  <IncludeBuildOutput>false</IncludeBuildOutput>
+	  <DevelopmentDependency>true</DevelopmentDependency>
+
 	  <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 	  <IncludeBuildOutput>false</IncludeBuildOutput>
 	  <DevelopmentDependency>true</DevelopmentDependency>
