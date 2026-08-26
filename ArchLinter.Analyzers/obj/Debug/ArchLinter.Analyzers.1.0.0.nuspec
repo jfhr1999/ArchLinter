@@ -5,7 +5,7 @@
     <version>1.0.0</version>
     <authors>ArchLinter.Analyzers</authors>
     <description>Package Description</description>
-    <repository type="git" commit="926456521d0ed0bfe1449e8698942e4f2bba7783" />
+    <repository type="git" commit="b1e42a6a39fefe9d3d29115c4037bc564b948dae" />
     <dependencies>
       <group targetFramework=".NETStandard2.0">
         <dependency id="Microsoft.CodeAnalysis.CSharp" version="4.8.0" exclude="Build,Analyzers" />
