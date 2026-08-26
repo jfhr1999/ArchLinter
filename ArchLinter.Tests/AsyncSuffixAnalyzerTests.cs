@@ -1,8 +1,8 @@
-﻿using Microsoft.CodeAnalysis.Testing;
-using Xunit;
+﻿
 using ArchLinter.Analyzers;
-using ArchLinter.Tests.Verifiers;
-using VerifyCS = ArchLinter.Tests.Verifiers.CSharpAnalyzerVerifier<ArchLinter.Analyzers.AsyncSuffixAnalizer>;
+using VerifyCS = ArchLinter.Tests.Verifiers.CSharpCodeFixVerifier<
+    ArchLinter.Analyzers.AsyncSuffixAnalizer,
+    ArchLinter.Analyzers.AsyncSuffixCodeFixProvider>;
 
 namespace ArchLinter.Tests
 {
@@ -26,7 +26,7 @@ public class TestService
         }
 
         [Fact]
-        public async Task MissingAsyncSuffix_TriggersWarning()
+        public async Task MissingAsyncSuffix_TriggersWarningAndAppliesFix()
         {
             var testCode = @"
 using System.Threading.Tasks;
@@ -39,11 +39,41 @@ public class TestService
     }
 }";
 
+            var fixedCode = @"
+using System.Threading.Tasks;
+
+public class TestService
+{
+    public async Task FetchDataAsync()
+    {
+        await Task.Delay(1);
+    }
+}";
+
             var expected = VerifyCS.Diagnostic("ARCH001")
                 .WithLocation(0)
                 .WithArguments("FetchData");
 
-            await VerifyCS.VerifyAnalyzerAsync(testCode, expected);
+            await VerifyCS.VerifyCodeFixAsync(testCode, expected, fixedCode);
+        }
+
+        [Fact]
+        public async Task TaskReturningMethodWithAsyncSuffix_TriggersNoDiagnostic()
+        {
+            var testCode = @"
+using System.Threading.Tasks;
+
+namespace TestNamespace;
+
+public class TestService
+{
+    public Task FetchDataAsync()
+    {
+        return Task.CompletedTask;
+    }
+}";
+
+            await VerifyCS.VerifyAnalyzerAsync(testCode);
         }
     }
 }

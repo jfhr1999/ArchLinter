@@ -3,32 +3,40 @@
   "WorkspaceRootPath": "C:\\Github\\ArchLinter\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|c:\\github\\archlinter\\archlinter.analyzers\\privatefieldnamingcodefixprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|solutionrelative:archlinter.analyzers\\privatefieldnamingcodefixprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CA4923F0-EC93-FB59-3B1A-BF6EDD3BE493}|ArchLinter.Tests\\ArchLinter.Tests.csproj|c:\\github\\archlinter\\archlinter.tests\\asyncsuffixanalyzertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA4923F0-EC93-FB59-3B1A-BF6EDD3BE493}|ArchLinter.Tests\\ArchLinter.Tests.csproj|solutionrelative:archlinter.tests\\asyncsuffixanalyzertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CA4923F0-EC93-FB59-3B1A-BF6EDD3BE493}|ArchLinter.Tests\\ArchLinter.Tests.csproj|c:\\github\\archlinter\\archlinter.tests\\privatefieldnamingcodefixtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CA4923F0-EC93-FB59-3B1A-BF6EDD3BE493}|ArchLinter.Tests\\ArchLinter.Tests.csproj|solutionrelative:archlinter.tests\\privatefieldnamingcodefixtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|c:\\github\\archlinter\\archlinter.analyzers\\asyncsuffixcodefixprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|solutionrelative:archlinter.analyzers\\asyncsuffixcodefixprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|c:\\github\\archlinter\\archlinter.analyzers\\privatefieldnaminganalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|solutionrelative:archlinter.analyzers\\privatefieldnaminganalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|c:\\github\\archlinter\\archlinter.analyzers\\asyncsuffixanalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|solutionrelative:archlinter.analyzers\\asyncsuffixanalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|c:\\github\\archlinter\\archlinter.analyzers\\interfacenaminganalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|solutionrelative:archlinter.analyzers\\interfacenaminganalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|c:\\github\\archlinter\\archlinter.analyzers\\archlinter.analyzers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|solutionrelative:archlinter.analyzers\\archlinter.analyzers.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{CA4923F0-EC93-FB59-3B1A-BF6EDD3BE493}|ArchLinter.Tests\\ArchLinter.Tests.csproj|c:\\github\\archlinter\\archlinter.tests\\interfacenaminganalyzertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA4923F0-EC93-FB59-3B1A-BF6EDD3BE493}|ArchLinter.Tests\\ArchLinter.Tests.csproj|solutionrelative:archlinter.tests\\interfacenaminganalyzertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|c:\\github\\archlinter\\archlinter.analyzers\\interfacenamingcodefixprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|solutionrelative:archlinter.analyzers\\interfacenamingcodefixprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA4923F0-EC93-FB59-3B1A-BF6EDD3BE493}|ArchLinter.Tests\\ArchLinter.Tests.csproj|c:\\github\\archlinter\\archlinter.tests\\verifiers\\csharpcodefixverifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA4923F0-EC93-FB59-3B1A-BF6EDD3BE493}|ArchLinter.Tests\\ArchLinter.Tests.csproj|solutionrelative:archlinter.tests\\verifiers\\csharpcodefixverifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{CA4923F0-EC93-FB59-3B1A-BF6EDD3BE493}|ArchLinter.Tests\\ArchLinter.Tests.csproj|c:\\github\\archlinter\\archlinter.tests\\verifiers\\csharpanalyzerverifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CA4923F0-EC93-FB59-3B1A-BF6EDD3BE493}|ArchLinter.Tests\\ArchLinter.Tests.csproj|solutionrelative:archlinter.tests\\verifiers\\csharpanalyzerverifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CA4923F0-EC93-FB59-3B1A-BF6EDD3BE493}|ArchLinter.Tests\\ArchLinter.Tests.csproj|c:\\github\\archlinter\\archlinter.tests\\asyncsuffixanalyzertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CA4923F0-EC93-FB59-3B1A-BF6EDD3BE493}|ArchLinter.Tests\\ArchLinter.Tests.csproj|solutionrelative:archlinter.tests\\asyncsuffixanalyzertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|c:\\github\\archlinter\\archlinter.analyzers\\asyncsuffixanalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{41AE16CE-19EA-5B54-632B-831DAA90620C}|ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj|solutionrelative:archlinter.analyzers\\asyncsuffixanalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,19 +46,47 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 11,
+          "SelectedChildIndex": 15,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PrivateFieldNamingAnalyzer.cs",
-              "DocumentMoniker": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\PrivateFieldNamingAnalyzer.cs",
-              "RelativeDocumentMoniker": "ArchLinter.Analyzers\\PrivateFieldNamingAnalyzer.cs",
-              "ToolTip": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\PrivateFieldNamingAnalyzer.cs",
-              "RelativeToolTip": "ArchLinter.Analyzers\\PrivateFieldNamingAnalyzer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA9AAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "CSharpCodeFixVerifier.cs",
+              "DocumentMoniker": "C:\\Github\\ArchLinter\\ArchLinter.Tests\\Verifiers\\CSharpCodeFixVerifier.cs",
+              "RelativeDocumentMoniker": "ArchLinter.Tests\\Verifiers\\CSharpCodeFixVerifier.cs",
+              "ToolTip": "C:\\Github\\ArchLinter\\ArchLinter.Tests\\Verifiers\\CSharpCodeFixVerifier.cs",
+              "RelativeToolTip": "ArchLinter.Tests\\Verifiers\\CSharpCodeFixVerifier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-24T03:56:35.426Z",
+              "WhenOpened": "2026-08-26T17:59:23.12Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CSharpAnalyzerVerifier.cs",
+              "DocumentMoniker": "C:\\Github\\ArchLinter\\ArchLinter.Tests\\Verifiers\\CSharpAnalyzerVerifier.cs",
+              "RelativeDocumentMoniker": "ArchLinter.Tests\\Verifiers\\CSharpAnalyzerVerifier.cs",
+              "ToolTip": "C:\\Github\\ArchLinter\\ArchLinter.Tests\\Verifiers\\CSharpAnalyzerVerifier.cs",
+              "RelativeToolTip": "ArchLinter.Tests\\Verifiers\\CSharpAnalyzerVerifier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T22:53:51.134Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AsyncSuffixCodeFixProvider.cs",
+              "DocumentMoniker": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\AsyncSuffixCodeFixProvider.cs",
+              "RelativeDocumentMoniker": "ArchLinter.Analyzers\\AsyncSuffixCodeFixProvider.cs",
+              "ToolTip": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\AsyncSuffixCodeFixProvider.cs",
+              "RelativeToolTip": "ArchLinter.Analyzers\\AsyncSuffixCodeFixProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-26T18:08:03.85Z",
               "EditorCaption": ""
             },
             {
@@ -91,59 +127,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "PrivateFieldNamingCodeFixTests.cs",
-              "DocumentMoniker": "C:\\Github\\ArchLinter\\ArchLinter.Tests\\PrivateFieldNamingCodeFixTests.cs",
-              "RelativeDocumentMoniker": "ArchLinter.Tests\\PrivateFieldNamingCodeFixTests.cs",
-              "ToolTip": "C:\\Github\\ArchLinter\\ArchLinter.Tests\\PrivateFieldNamingCodeFixTests.cs",
-              "RelativeToolTip": "ArchLinter.Tests\\PrivateFieldNamingCodeFixTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "InterfaceNamingAnalyzerTests.cs",
+              "DocumentMoniker": "C:\\Github\\ArchLinter\\ArchLinter.Tests\\InterfaceNamingAnalyzerTests.cs",
+              "RelativeDocumentMoniker": "ArchLinter.Tests\\InterfaceNamingAnalyzerTests.cs",
+              "ToolTip": "C:\\Github\\ArchLinter\\ArchLinter.Tests\\InterfaceNamingAnalyzerTests.cs",
+              "RelativeToolTip": "ArchLinter.Tests\\InterfaceNamingAnalyzerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-24T03:50:26.172Z",
+              "WhenOpened": "2026-08-26T17:50:31.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InterfaceNamingCodeFixProvider.cs",
+              "DocumentMoniker": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\InterfaceNamingCodeFixProvider.cs",
+              "RelativeDocumentMoniker": "ArchLinter.Analyzers\\InterfaceNamingCodeFixProvider.cs",
+              "ToolTip": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\InterfaceNamingCodeFixProvider.cs",
+              "RelativeToolTip": "ArchLinter.Analyzers\\InterfaceNamingCodeFixProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-26T17:24:21.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InterfaceNamingAnalyzer.cs",
+              "DocumentMoniker": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\InterfaceNamingAnalyzer.cs",
+              "RelativeDocumentMoniker": "ArchLinter.Analyzers\\InterfaceNamingAnalyzer.cs",
+              "ToolTip": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\InterfaceNamingAnalyzer.cs",
+              "RelativeToolTip": "ArchLinter.Analyzers\\InterfaceNamingAnalyzer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-26T17:07:02.634Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "PrivateFieldNamingCodeFixProvider.cs",
-              "DocumentMoniker": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\PrivateFieldNamingCodeFixProvider.cs",
-              "RelativeDocumentMoniker": "ArchLinter.Analyzers\\PrivateFieldNamingCodeFixProvider.cs",
-              "ToolTip": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\PrivateFieldNamingCodeFixProvider.cs",
-              "RelativeToolTip": "ArchLinter.Analyzers\\PrivateFieldNamingCodeFixProvider.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAwwD4AAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-24T03:45:41.946Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "CSharpAnalyzerVerifier.cs",
-              "DocumentMoniker": "C:\\Github\\ArchLinter\\ArchLinter.Tests\\Verifiers\\CSharpAnalyzerVerifier.cs",
-              "RelativeDocumentMoniker": "ArchLinter.Tests\\Verifiers\\CSharpAnalyzerVerifier.cs",
-              "ToolTip": "C:\\Github\\ArchLinter\\ArchLinter.Tests\\Verifiers\\CSharpAnalyzerVerifier.cs",
-              "RelativeToolTip": "ArchLinter.Tests\\Verifiers\\CSharpAnalyzerVerifier.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-20T22:53:51.134Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
               "Title": "AsyncSuffixAnalyzerTests.cs",
               "DocumentMoniker": "C:\\Github\\ArchLinter\\ArchLinter.Tests\\AsyncSuffixAnalyzerTests.cs",
               "RelativeDocumentMoniker": "ArchLinter.Tests\\AsyncSuffixAnalyzerTests.cs",
               "ToolTip": "C:\\Github\\ArchLinter\\ArchLinter.Tests\\AsyncSuffixAnalyzerTests.cs",
               "RelativeToolTip": "ArchLinter.Tests\\AsyncSuffixAnalyzerTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowEwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-20T22:46:37.435Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "ArchLinter.Analyzers.csproj",
               "DocumentMoniker": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj",
               "RelativeDocumentMoniker": "ArchLinter.Analyzers\\ArchLinter.Analyzers.csproj",
@@ -156,13 +192,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 2,
               "Title": "AsyncSuffixAnalizer.cs",
               "DocumentMoniker": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\AsyncSuffixAnalizer.cs",
               "RelativeDocumentMoniker": "ArchLinter.Analyzers\\AsyncSuffixAnalizer.cs",
               "ToolTip": "C:\\Github\\ArchLinter\\ArchLinter.Analyzers\\AsyncSuffixAnalizer.cs",
               "RelativeToolTip": "ArchLinter.Analyzers\\AsyncSuffixAnalizer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-20T22:42:41.922Z",
               "EditorCaption": ""
